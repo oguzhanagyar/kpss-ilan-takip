@@ -137,7 +137,9 @@ def main():
         ilan_adi = baslik.split(" - ", 1)[1].strip() if " - " in baslik else baslik
         bitis = (ilan.get("bitTarih") or "")[:10]
         goruldu.setdefault(guid, bugun)
-        ortak = dict(kurum=kurum, ilan=ilan_adi, bitis=bitis, ilk=goruldu[guid])
+        # basTarih / bitTarih Türkiye saatiyle gelir, ör. "2026-12-21T14:00:00"
+        ortak = dict(kurum=kurum, ilan=ilan_adi, bitis=bitis, ilk=goruldu[guid],
+                     baslangic=(ilan.get("basTarih") or "")[:16], bitisSaat=(ilan.get("bitTarih") or "")[11:16])
 
         if ilan.get("ilanTipi") != 1:  # başvurusu başka sitede olan ilanlar
             if "merkezi yerleştirme" in kucult(tur + " " + baslik):
