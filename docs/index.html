@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KPSS ilan takibi</title>
+<meta name="description" content="Ankara ve Düzce'deki devlet iş ilanlarından Uluslararası İlişkiler mezunlarına uygun olanlar. Her sabah Kariyer Kapısı'ndan otomatik güncellenir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#fff,#0a0a0a);--ink:light-dark(#111,#f1f1f1);--mute:light-dark(#5f5f5f,#a5a5a5);
+  --line:light-dark(#e4e4e4,#2a2a2a);--soft:light-dark(#f5f5f5,#161616);
+  --mint:#b8f5d0;--mint-ink:#06331a;--red:light-dark(#c4161c,#ff7070);
+  --memur:light-dark(#0b5d63,#5fc8cf);--sozlesmeli:light-dark(#1f4fbf,#8fb0ff);--isci:light-dark(#a24a00,#ffad66);--ajans:light-dark(#5b5b5b,#bdbdbd)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1100px;margin-inline:auto;padding-inline:max(4vw,16px)}
+h1,h2,.big{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}
+h2{font-size:clamp(22px,3vw,28px);margin-bottom:6px}
+a{color:inherit}
+header{background:var(--mint);color:var(--mint-ink);padding-block:clamp(28px,5vw,56px)}
+header p{margin:10px 0 0;font-size:17px;max-width:60ch}
+header .upd{font-size:14px;opacity:.8}
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin-top:24px}
+.types div{background:#fff;color:#111;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.4}
+.types b{display:block;font-size:15px;margin-bottom:2px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
+section{padding-block:clamp(28px,5vw,48px);border-bottom:1px solid var(--line)}
+.sub{color:var(--mute);margin:0 0 20px;max-width:65ch}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.card.done{opacity:.55}
+.status{align-self:flex-start;font-weight:600;font-size:14px;padding:4px 12px;border-radius:999px;color:#fff}
+.s-memur{background:var(--memur)}.s-sozlesmeli{background:var(--sozlesmeli)}.s-isci{background:var(--isci)}.s-ajans{background:var(--ajans)}
+:root .status{color:light-dark(#fff,#0a0a0a)}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.kurum{font-size:14px;color:var(--mute)}
+.kadro{font:700 20px/1.2 "Space Grotesk",sans-serif;margin:2px 0 0}
+.due{flex:none;text-align:center;border-radius:12px;padding:8px 10px;min-width:70px;background:var(--soft)}
+.due b{display:block;font:700 22px/1 "Space Grotesk",sans-serif}
+.due span{font-size:12px}
+.due.urgent{background:var(--red);color:#fff}
+.due.soon{background:var(--mint);color:var(--mint-ink)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute)}
+.facts strong{color:var(--ink);font-weight:600}
+ul.chk{list-style:none;margin:0;padding:0;font-size:14px;display:grid;gap:4px}
+ul.chk li{padding-left:22px;position:relative}
+ul.chk li::before{position:absolute;left:0;font-weight:700}
+ul.chk li.ok::before{content:"✓";color:#19a35a}
+ul.chk li.warn::before{content:"!";color:var(--red);left:5px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.btn.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn[aria-pressed=true]{background:var(--mint);color:var(--mint-ink);border-color:var(--mint)}
+.btn:focus-visible,summary:focus-visible{outline:3px solid #19a35a;outline-offset:2px}
+.empty{color:var(--mute);padding:24px;border:1px dashed var(--line);border-radius:16px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td small{display:block;color:var(--mute)}
+.scroll{overflow-x:auto}
+details summary{cursor:pointer;font:700 clamp(20px,2.6vw,24px) "Space Grotesk",sans-serif;min-height:44px;display:flex;align-items:center}
+footer{padding-block:28px;font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="w">
+    <h1>KPSS ilan takibi</h1>
+    <p>Ankara ve Düzce'deki devlet iş ilanlarından Uluslararası İlişkiler mezunu olarak başvurabileceğiniz kadrolar.</p>
+    <p class="upd" id="upd">Yükleniyor…</p>
+    <div class="types">
+      <div><b><span class="dot s-memur"></span>Memur</b>Kadrolu devlet memuru. En güvenceli statü.</div>
+      <div><b><span class="dot s-sozlesmeli"></span>Sözleşmeli</b>4/B sözleşmeli personel; şartlar oluşunca kadroya geçilir.</div>
+      <div><b><span class="dot s-isci"></span>İşçi</b>Devlette işçi kadrosu; İş Kanunu'na tabi.</div>
+      <div><b><span class="dot s-ajans"></span>Ajans personeli</b>Kalkınma ajansı; memur değil, İş Kanunu'na tabi.</div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section><div class="w">
+    <h2>Başvurabileceğiniz ilanlar</h2>
+    <p class="sub">Son başvuru tarihine göre sıralı. "Şartları okuyun" yazanlarda bölüm veya puan şartı ilan metninde net değil.</p>
+    <div class="list" id="aday"></div>
+  </div></section>
+
+  <section><div class="w">
+    <h2>ÖSYM tercihleri</h2>
+    <p class="sub">Bu ilanlara ÖSYM sitesinden KPSS puanınızla tercih yapılır. Tercih kılavuzunda Ankara ve Düzce kadrolarına bakın.</p>
+    <div class="scroll"><table class="stack" id="osym"><thead><tr><th>Kurum</th><th>Tür</th><th>Son gün</th><th></th></tr></thead><tbody></tbody></table></div>
+  </div></section>
+
+  <section><div class="w">
+    <details>
+      <summary id="elenenBaslik">Uygun olmayan ilanlar</summary>
+      <p class="sub">Ankara veya Düzce'de olup bölümünüz ya da puanınız yüzünden başvuramayacağınız kadrolar.</p>
+      <div class="scroll"><table class="stack" id="elenen"><thead><tr><th>Kurum ve kadro</th><th>Tür</th><th>Neden</th><th>Son gün</th></tr></thead><tbody></tbody></table></div>
+    </details>
+  </div></section>
+</main>
+
+<footer><div class="w">
+  <p>Veriler her sabah Kariyer Kapısı'ndan (kariyerkapisi.gov.tr) otomatik alınır. Uygunluk ilan metninden otomatik çıkarılır ve hatalı olabilir; başvurmadan önce ilanı mutlaka okuyun. "Başvurdum" işaretleri yalnızca bu cihazdaki tarayıcıda saklanır.</p>
+</div></footer>
+
+<script>
+{
+const $ = i => document.getElementById(i);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe = u => /^https:\/\//.test(u || '') ? u : '#';
+const bugun = () => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); };
+const gun = s => { const [y, m, d] = (s || '').split('-').map(Number); return y ? new Date(y, m - 1, d) : null; };
+const kalan = s => { const d = gun(s); return d ? Math.round((d - bugun()) / 864e5) : null; };
+const tarih = s => { const d = gun(s); return d ? d.toLocaleDateString('tr-TR', {day: 'numeric', month: 'long', weekday: 'long'}) : '—'; };
+const kisa = s => { const d = gun(s); return d ? d.toLocaleDateString('tr-TR', {day: 'numeric', month: 'short'}) : '—'; };
+const buyukHarf = s => String(s || '').toLocaleLowerCase('tr-TR').replace(/(^|[\s(/-])(\p{L})/gu, (m, a, b) => a + b.toLocaleUpperCase('tr-TR')).replace(/\bVe\b/g, 've');
+const bugunStr = () => { const d = bugun(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+
+const KEY = 'kpss-basvurdum';
+let isaret = {};
+try { isaret = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { isaret = {}; }
+const kaydet = () => { try { localStorage.setItem(KEY, JSON.stringify(isaret)); } catch (e) {} };
+
+let ilanlar = [];
+
+function kart(x) {
+  const k = kalan(x.bitis);
+  const cls = k <= 2 ? 'urgent' : k <= 7 ? 'soon' : '';
+  const yapildi = !!isaret[x.id];
+  const yeni = x.ilk === bugunStr();
+  const notlar = (x.notlar || []).map(n => {
+    const kotu = /deneyim|kontrol edin|bulunamadı|tabloda|gibi/.test(n);
+    return `<li class="${kotu ? 'warn' : 'ok'}">${esc(n)}</li>`;
+  }).join('');
+  return `<article class="card ${yapildi ? 'done' : ''}">
+    <div class="row">
+      <span class="status s-${esc(x.statu)}" title="${esc(x.statuAciklama)}">${esc(x.statuAd)}</span>
+      <div class="due ${cls}"><b>${k === 0 ? 'Bugün' : esc(k)}</b><span>${k === 0 ? 'son gün' : 'gün kaldı'}</span></div>
+    </div>
+    <div>
+      <div class="kurum">${esc(buyukHarf(x.kurum))}${yeni ? ' · <strong>yeni</strong>' : ''}</div>
+      <p class="kadro">${esc(buyukHarf(x.kadro))}</p>
+    </div>
+    <div class="facts">
+      <span><strong>${esc(x.il)}</strong>${x.kontenjan ? ' · ' + esc(x.kontenjan) + ' kişi' : ''}</span>
+      <span>Son gün: <strong>${esc(tarih(x.bitis))}</strong></span>
+    </div>
+    <ul class="chk">${notlar}${x.grup === 'kontrol' ? '<li class="warn">Şartları ilan metninden okuyun</li>' : ''}</ul>
+    <div class="acts">
+      <a class="btn go" href="${esc(safe(x.link))}" target="_blank" rel="noopener">İlana git</a>
+      <button class="btn" data-id="${esc(x.id)}" aria-pressed="${yapildi}">${yapildi ? 'Başvurdum ✓' : 'Başvurdum'}</button>
+    </div>
+  </article>`;
+}
+
+function ciz() {
+  const acik = ilanlar.filter(x => (kalan(x.bitis) ?? 0) >= 0);
+  const aday = acik.filter(x => x.grup === 'uygun' || x.grup === 'kontrol')
+    .sort((a, b) => !!isaret[a.id] - !!isaret[b.id] || a.bitis.localeCompare(b.bitis) || (a.grup === 'uygun' ? -1 : 1));
+  $('aday').innerHTML = aday.length ? aday.map(kart).join('') : '<p class="empty">Şu an size uygun açık ilan yok. Liste her sabah yenilenir.</p>';
+
+  const osym = acik.filter(x => x.grup === 'osym');
+  $('osym').tBodies[0].innerHTML = osym.length ? osym.map(x => `<tr>
+    <td>${esc(buyukHarf(x.kurum))}</td>
+    <td><span class="dot s-${esc(x.statu)}"></span>${esc(x.statuAd)}</td>
+    <td>${esc(kisa(x.bitis))}</td>
+    <td><a href="${esc(safe(x.link))}" target="_blank" rel="noopener">ÖSYM'ye git</a></td></tr>`).join('')
+    : '<tr><td colspan="4">Açık ÖSYM tercih dönemi yok.</td></tr>';
+
+  const elenen = acik.filter(x => x.grup === 'elenen');
+  $('elenenBaslik').textContent = `Uygun olmayan ilanlar (${elenen.length})`;
+  $('elenen').tBodies[0].innerHTML = elenen.map(x => `<tr>
+    <td>${esc(buyukHarf(x.kadro))}<small>${esc(buyukHarf(x.kurum))}</small></td>
+    <td><span class="dot s-${esc(x.statu)}"></span>${esc(x.statuAd)}</td>
+    <td>${esc((x.notlar || []).filter(n => /yok|yetmiyor|edilmiyor|değil|için$/.test(n)).join('; ') || (x.notlar || [])[0] || '')}</td>
+    <td>${esc(kisa(x.bitis))}</td></tr>`).join('');
+}
+
+$('aday').addEventListener('click', e => {
+  const b = e.target.closest('button[data-id]');
+  if (!b) return;
+  const id = b.dataset.id;
+  if (isaret[id]) delete isaret[id]; else isaret[id] = bugunStr();
+  kaydet();
+  ciz();
+});
+
+fetch('data.json', {cache: 'no-store'}).then(r => r.json()).then(d => {
+  ilanlar = d.ilanlar || [];
+  const g = new Date(d.guncelleme);
+  $('upd').textContent = `Son güncelleme: ${g.toLocaleString('tr-TR', {day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit'})} · ${d.taranan} ilan tarandı`;
+  ciz();
+}).catch(() => { $('upd').textContent = 'İlan verisi yüklenemedi, sayfayı yenileyin.'; });
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

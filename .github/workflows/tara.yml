@@ -1,0 +1,41 @@
+name: Günlük ilan taraması
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # her gün 09:00 (Türkiye saati)
+  workflow_dispatch:       # Actions sekmesinden elle çalıştırmak için
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tara
+  cancel-in-progress: false
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kariyer Kapısı'nı tara
+        env:
+          KPSS_PROFIL: ${{ secrets.KPSS_PROFIL }}
+        run: python tarayici.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json goruldu.json
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+          else
+            git commit -m "İlan verisi güncellendi ($(TZ=Europe/Istanbul date +%Y-%m-%d))"
+            git push
+          fi
