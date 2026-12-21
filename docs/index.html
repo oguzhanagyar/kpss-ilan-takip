@@ -57,6 +57,10 @@ ul.chk li.warn::before{content:"!";color:var(--red);left:5px}
 .btn.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn[aria-pressed=true]{background:var(--mint);color:var(--mint-ink);border-color:var(--mint)}
 .btn:focus-visible,summary:focus-visible{outline:3px solid #19a35a;outline-offset:2px}
+.dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dates div{background:var(--soft);border-radius:10px;padding:8px 10px;display:flex;flex-direction:column}
+.dates span{font-size:13px;color:var(--mute)}
+.dates strong{font-size:15px;font-weight:600}
 .soon-open{font-size:14px;font-weight:600;padding:8px 12px;border-radius:10px;background:light-dark(#fff4d6,#3a2e0a);color:light-dark(#6b4a00,#ffd77a)}
 .empty{color:var(--mute);padding:24px;border:1px dashed var(--line);border-radius:16px}
 table{width:100%;border-collapse:collapse;font-size:15px}
@@ -87,21 +91,21 @@ footer{padding-block:28px;font-size:14px;color:var(--mute)}
 <main>
   <section><div class="w">
     <h2>Başvurabileceğiniz ilanlar</h2>
-    <p class="sub">Son başvuru tarihine göre sıralı. "Şartları okuyun" yazanlarda bölüm veya puan şartı ilan metninde net değil.</p>
+    <p class="sub">Son başvuru tarihine göre sıralı; saatler Türkiye saatidir. "Şartları okuyun" yazanlarda bölüm veya puan şartı ilan metninde net değil.</p>
     <div class="list" id="aday"></div>
   </div></section>
 
   <section><div class="w">
     <h2>ÖSYM tercihleri</h2>
     <p class="sub">Bu ilanlara ÖSYM sitesinden KPSS puanınızla tercih yapılır. Tercih kılavuzunda Ankara ve Düzce kadrolarına bakın.</p>
-    <div class="scroll"><table class="stack" id="osym"><thead><tr><th>Kurum</th><th>Tür</th><th>Son gün</th><th></th></tr></thead><tbody></tbody></table></div>
+    <div class="scroll"><table class="stack" id="osym"><thead><tr><th>Kurum</th><th>Tür</th><th>Başvuru tarihleri</th><th></th></tr></thead><tbody></tbody></table></div>
   </div></section>
 
   <section><div class="w">
     <details>
       <summary id="elenenBaslik">Uygun olmayan ilanlar</summary>
       <p class="sub">Ankara veya Düzce'de olup bölümünüz ya da puanınız yüzünden başvuramayacağınız kadrolar.</p>
-      <div class="scroll"><table class="stack" id="elenen"><thead><tr><th>Kurum ve kadro</th><th>Tür</th><th>Neden</th><th>Son gün</th></tr></thead><tbody></tbody></table></div>
+      <div class="scroll"><table class="stack" id="elenen"><thead><tr><th>Kurum ve kadro</th><th>Tür</th><th>Neden</th><th>Başvuru tarihleri</th></tr></thead><tbody></tbody></table></div>
     </details>
   </div></section>
 </main>
@@ -118,11 +122,13 @@ const safe = u => /^https:\/\//.test(u || '') ? u : '#';
 const bugun = () => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); };
 const gun = s => { const [y, m, d] = (s || '').split('-').map(Number); return y ? new Date(y, m - 1, d) : null; };
 const kalan = s => { const d = gun(s); return d ? Math.round((d - bugun()) / 864e5) : null; };
-const tarih = s => { const d = gun(s); return d ? d.toLocaleDateString('tr-TR', {day: 'numeric', month: 'long', weekday: 'long'}) : '—'; };
-const kisa = s => { const d = gun(s); return d ? d.toLocaleDateString('tr-TR', {day: 'numeric', month: 'short'}) : '—'; };
 const buyukHarf = s => String(s || '').toLocaleLowerCase('tr-TR').replace(/(^|[\s(/-])(\p{L})/gu, (m, a, b) => a + b.toLocaleUpperCase('tr-TR')).replace(/\bVe\b/g, 've');
 const bugunStr = () => { const d = bugun(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
+const saatli = (gunStr, saat, uzun) => { const d = gun(gunStr); if (!d) return '—'; const t = d.toLocaleDateString('tr-TR', uzun ? {day: 'numeric', month: 'long', weekday: 'short'} : {day: 'numeric', month: 'short'}); return saat ? `${t}, ${saat}` : t; };
+const baslar = (x, uzun) => x.baslangic ? saatli(x.baslangic.slice(0, 10), x.baslangic.slice(11, 16), uzun) : '—';
+const biter = (x, uzun) => saatli(x.bitis, x.bitisSaat, uzun);
+const aralik = x => `${baslar(x)} – ${biter(x)}`;
 const acilis = x => x.baslangic ? new Date(x.baslangic + ':00+03:00') : null;
 const acilmadi = x => { const a = acilis(x); return a && a > new Date(); };
 const acilisYazi = x => acilis(x).toLocaleString('tr-TR', {day: 'numeric', month: 'long', weekday: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul'});
@@ -154,7 +160,10 @@ function kart(x) {
     </div>
     <div class="facts">
       <span><strong>${esc(x.il)}</strong>${x.kontenjan ? ' · ' + esc(x.kontenjan) + ' kişi' : ''}</span>
-      <span>Son gün: <strong>${esc(tarih(x.bitis))}${x.bitisSaat ? ' ' + esc(x.bitisSaat) : ''}</strong></span>
+    </div>
+    <div class="dates">
+      <div><span>Başvuru başlangıcı</span><strong>${esc(baslar(x, true))}</strong></div>
+      <div><span>Son başvuru</span><strong>${esc(biter(x, true))}</strong></div>
     </div>
     ${acilmadi(x) ? `<div class="soon-open">Başvuru henüz açılmadı · ${esc(acilisYazi(x))} açılıyor</div>` : ''}
     <ul class="chk">${notlar}${x.grup === 'kontrol' ? '<li class="warn">Şartları ilan metninden okuyun</li>' : ''}</ul>
@@ -175,7 +184,7 @@ function ciz() {
   $('osym').tBodies[0].innerHTML = osym.length ? osym.map(x => `<tr>
     <td>${esc(buyukHarf(x.kurum))}</td>
     <td><span class="dot s-${esc(x.statu)}"></span>${esc(x.statuAd)}</td>
-    <td>${acilmadi(x) ? esc(kisa(x.baslangic.slice(0, 10))) + ' açılıyor · ' : ''}${esc(kisa(x.bitis))}</td>
+    <td>${esc(aralik(x))}${acilmadi(x) ? '<small>Henüz açılmadı</small>' : ''}</td>
     <td><a href="${esc(safe(x.link))}" target="_blank" rel="noopener">ÖSYM'ye git</a></td></tr>`).join('')
     : '<tr><td colspan="4">Açık ÖSYM tercih dönemi yok.</td></tr>';
 
@@ -185,7 +194,7 @@ function ciz() {
     <td>${esc(buyukHarf(x.kadro))}<small>${esc(buyukHarf(x.kurum))}</small></td>
     <td><span class="dot s-${esc(x.statu)}"></span>${esc(x.statuAd)}</td>
     <td>${esc((x.notlar || []).filter(n => /yok|yetmiyor|edilmiyor|değil|için$/.test(n)).join('; ') || (x.notlar || [])[0] || '')}</td>
-    <td>${esc(kisa(x.bitis))}</td></tr>`).join('');
+    <td>${esc(aralik(x))}</td></tr>`).join('');
 }
 
 $('aday').addEventListener('click', e => {
