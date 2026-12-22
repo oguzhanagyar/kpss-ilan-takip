@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-21T10:49+03:00",
- "taranan": 58,
+ "guncelleme": "2026-12-22T09:28+03:00",
+ "taranan": 56,
  "profil": {
   "bolum": "Uluslararası İlişkiler (lisans)",
   "iller": [
@@ -9,112 +9,6 @@
   ]
  },
  "ilanlar": [
-  {
-   "kurum": "REKABET KURUMU BAŞKANLIĞI",
-   "ilan": "REKABET UZMAN YARDIMCILIĞI GİRİŞ SINAVI",
-   "bitis": "2026-12-21",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-07T00:01",
-   "bitisSaat": "23:59",
-   "id": "5fb0c697-781e-4ea8-befb-3f041d6b9385-0",
-   "grup": "elenen",
-   "statu": "memur",
-   "statuAd": "Memur (kariyer meslek)",
-   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
-   "kadro": "Rekabet Uzman Yardımcılığı (Genel)",
-   "il": "Ankara",
-   "kontenjan": 15,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385",
-   "notlar": [
-    "İİBF / Siyasal Bilgiler mezunları sayılmış; bölümünüzü kontrol edin",
-    "KPSS P2 en az 80 isteniyor; puanınız yetmiyor"
-   ]
-  },
-  {
-   "kurum": "REKABET KURUMU BAŞKANLIĞI",
-   "ilan": "REKABET UZMAN YARDIMCILIĞI GİRİŞ SINAVI",
-   "bitis": "2026-12-21",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-07T00:01",
-   "bitisSaat": "23:59",
-   "id": "5fb0c697-781e-4ea8-befb-3f041d6b9385-1",
-   "grup": "elenen",
-   "statu": "memur",
-   "statuAd": "Memur (kariyer meslek)",
-   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
-   "kadro": "Rekabet Uzman Yardımcılığı (İktisat)",
-   "il": "Ankara",
-   "kontenjan": 15,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385",
-   "notlar": [
-    "Uluslararası İlişkiler bölümü kabul edilmiyor",
-    "KPSS P2 en az 80 isteniyor; puanınız yetmiyor"
-   ]
-  },
-  {
-   "kurum": "REKABET KURUMU BAŞKANLIĞI",
-   "ilan": "REKABET UZMAN YARDIMCILIĞI GİRİŞ SINAVI",
-   "bitis": "2026-12-21",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-07T00:01",
-   "bitisSaat": "23:59",
-   "id": "5fb0c697-781e-4ea8-befb-3f041d6b9385-2",
-   "grup": "elenen",
-   "statu": "memur",
-   "statuAd": "Memur (kariyer meslek)",
-   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
-   "kadro": "Rekabet Uzman Yardımcılığı (Hukuk)",
-   "il": "Ankara",
-   "kontenjan": 15,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385",
-   "notlar": [
-    "Uluslararası İlişkiler bölümü kabul edilmiyor",
-    "KPSS P2 en az 80 isteniyor; puanınız yetmiyor"
-   ]
-  },
-  {
-   "kurum": "REKABET KURUMU BAŞKANLIĞI",
-   "ilan": "REKABET UZMAN YARDIMCILIĞI GİRİŞ SINAVI",
-   "bitis": "2026-12-21",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-07T00:01",
-   "bitisSaat": "23:59",
-   "id": "5fb0c697-781e-4ea8-befb-3f041d6b9385-3",
-   "grup": "elenen",
-   "statu": "memur",
-   "statuAd": "Memur (kariyer meslek)",
-   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
-   "kadro": "Rekabet Uzman Yardımcılığı (Bilişim)",
-   "il": "Ankara",
-   "kontenjan": 10,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P2 en az 80 isteniyor; puanınız yetmiyor"
-   ]
-  },
-  {
-   "kurum": "SAVUNMA SANAYİİ BAŞKANLIĞI",
-   "ilan": "PROJE BAZLI SÖZLEŞMELİ PERSONEL ALIMI GİRİŞ SINAVI 2026",
-   "bitis": "2026-12-21",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-11-20T10:00",
-   "bitisSaat": "23:59",
-   "id": "41353f9d-7dda-4b65-b2ba-de6bf8e72f54-0",
-   "grup": "kontrol",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli (proje bazlı)",
-   "statuAciklama": "Belirli süreli sözleşmeli personel; kadroya geçiş hakkı yoktur.",
-   "kadro": "Özel Bilgi ve İhtisas Alanları",
-   "il": "Ankara",
-   "kontenjan": 26,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54",
-   "notlar": [
-    "Herhangi bir lisans bölümü kabul ediliyor gibi",
-    "KPSS bilgisi ilanda bulunamadı",
-    "Mesleki deneyim şartı var"
-   ]
-  },
   {
    "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
    "ilan": "20 KÜLTÜR VE TURİZM UZMAN YARDIMCILIĞI YARIŞMA SINAV DUYURUSU",
@@ -549,18 +443,16 @@
    "ilk": "2026-12-21",
    "baslangic": "2026-12-17T15:30",
    "bitisSaat": "23:59",
-   "id": "e90603ef-c6ca-40df-b139-392a9868c134-0",
-   "grup": "elenen",
+   "id": "e90603ef-c6ca-40df-b139-392a9868c134",
+   "grup": "osym",
    "statu": "memur",
    "statuAd": "Memur (kadrolu)",
    "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
-   "kadro": "SAĞLIK BAKANLIĞI - TÜRKİYE HUDUT VE SAHİLLER SAĞLIK GENEL MÜDÜRLÜĞÜ 2026/2 ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
-   "il": "?",
-   "kontenjan": null,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
+   "kadro": "ÖSYM ile tercih (KPSS puanıyla yerleştirme)",
+   "il": "Kılavuza bakın",
+   "link": "https://ais.osym.gov.tr/",
    "notlar": [
-    "Uluslararası İlişkiler bölümü kabul edilmiyor",
-    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
+    "Tercih kılavuzunda Ankara / Düzce ve Uluslararası İlişkiler kodlu kadroları arayın"
    ]
   },
   {
