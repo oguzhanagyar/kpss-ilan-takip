@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T09:28+03:00",
+ "guncelleme": "2026-12-23T10:38+03:00",
  "taranan": 56,
  "profil": {
   "bolum": "Uluslararası İlişkiler (lisans)",
@@ -451,6 +451,25 @@
    "kadro": "ÖSYM ile tercih (KPSS puanıyla yerleştirme)",
    "il": "Kılavuza bakın",
    "link": "https://ais.osym.gov.tr/",
+   "notlar": [
+    "Tercih kılavuzunda Ankara / Düzce ve Uluslararası İlişkiler kodlu kadroları arayın"
+   ]
+  },
+  {
+   "kurum": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ",
+   "ilan": "KPSS 2026/2 MERKEZİ YERLEŞTİRME İLE SÖZLEŞMELİ PERSONEL ALIMI",
+   "bitis": "2026-12-24",
+   "ilk": "2026-12-23",
+   "baslangic": "2026-12-22T10:00",
+   "bitisSaat": "23:59",
+   "id": "a38592c5-c8a7-4599-8629-468c6c9e98f3",
+   "grup": "osym",
+   "statu": "sozlesmeli",
+   "statuAd": "Sözleşmeli (kamu şirketi)",
+   "statuAciklama": "Kamu iktisadi teşebbüsünde sözleşmeli personel.",
+   "kadro": "ÖSYM ile tercih (KPSS puanıyla yerleştirme)",
+   "il": "Kılavuza bakın",
+   "link": "https://osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
    "notlar": [
     "Tercih kılavuzunda Ankara / Düzce ve Uluslararası İlişkiler kodlu kadroları arayın"
    ]
