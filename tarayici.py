@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kariyer Kapısı'ndaki aktif kamu iş ilanlarını tarar; Ankara/Düzce kadrolarından
+"""Kariyer Kapısı'ndaki aktif kamu iş ilanlarını tarar; Ankara, Düzce, Bolu ve Eskişehir kadrolarından
 Uluslararası İlişkiler mezunu ve verilen KPSS puanlarına uygun görünenleri seçer.
 
 KPSS puanları koda yazılmaz:
@@ -16,7 +16,9 @@ KLASOR = Path(__file__).resolve().parent
 API = "https://api.kariyerkapisi.gov.tr/api"
 SITE = "https://kariyerkapisi.gov.tr"
 
-ILLER = {"ANKARA", "DÜZCE", "BAKANLIK MERKEZ TEŞKİLATI"}  # merkez teşkilatı = Ankara
+IL_ADLARI = {"ANKARA": "Ankara", "DÜZCE": "Düzce", "BOLU": "Bolu", "ESKİŞEHİR": "Eskişehir",
+             "BAKANLIK MERKEZ TEŞKİLATI": "Ankara (merkez)"}
+ILLER = set(IL_ADLARI)
 BOLUM_ANAHTARLARI = ["uluslararası ilişkiler", "siyaset bilimi ve uluslararası"]
 GENEL_LISANS = ["herhangi bir lisans", "lisans programlarının herhangi", "herhangi bir fakülte",
                 "herhangi bir bölüm", "dört yıllık", "4 yıllık", "her hangi bir lisans",
@@ -147,7 +149,7 @@ def main():
                 kayitlar.append(dict(ortak, id=guid, grup="osym", statu=kod, statuAd=etiket, statuAciklama=acik,
                                      kadro="ÖSYM ile tercih (KPSS puanıyla yerleştirme)", il="Kılavuza bakın",
                                      link=ilan.get("basvuruLinki", "").strip() or "https://ais.osym.gov.tr",
-                                     notlar=["Tercih kılavuzunda Ankara / Düzce ve Uluslararası İlişkiler kodlu kadroları arayın"]))
+                                     notlar=["Tercih kılavuzunda Ankara, Düzce, Bolu ve Eskişehir için Uluslararası İlişkiler kodlu kadroları arayın"]))
             continue
 
         try:
@@ -180,9 +182,9 @@ def main():
                 grup = "uygun"
             else:
                 grup = "kontrol"
-            il_goster = ", ".join(sorted("Ankara (merkez)" if i == "BAKANLIK MERKEZ TEŞKİLATI" else i.title() for i in (hedef or iller)))
+            il_goster = ", ".join(sorted(IL_ADLARI.get(i, i) for i in (hedef or iller)))
             kayitlar.append(dict(ortak, id=f"{guid}-{sira}", grup=grup, statu=kod, statuAd=etiket, statuAciklama=acik,
-                                 kadro=kadro_adi or ilan_adi, il=il_goster.replace("Düzce".title(), "Düzce"),
+                                 kadro=kadro_adi or ilan_adi, il=il_goster,
                                  kontenjan=sum((k.get("kontenjan") or 0) for k in kont_list if il_ad(k) in ILLER) or None,
                                  link=f"{SITE}/IlanDetay?i={guid}", notlar=notlar))
 
@@ -191,7 +193,7 @@ def main():
     goruldu_dosya.write_text(json.dumps(goruldu, ensure_ascii=False, indent=1) + "\n")
 
     veri = {"guncelleme": simdi.isoformat(timespec="minutes"), "taranan": len(ilanlar),
-            "profil": {"bolum": "Uluslararası İlişkiler (lisans)", "iller": ["Ankara", "Düzce"]},
+            "profil": {"bolum": "Uluslararası İlişkiler (lisans)", "iller": ["Ankara", "Düzce", "Bolu", "Eskişehir"]},
             "ilanlar": sorted(kayitlar, key=lambda x: (x["bitis"], x["kurum"]))}
     (KLASOR / "docs" / "data.json").write_text(json.dumps(veri, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 

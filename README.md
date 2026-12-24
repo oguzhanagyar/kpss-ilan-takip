@@ -1,6 +1,6 @@
 # KPSS ilan takibi
 
-Kariyer Kapısı'ndaki aktif devlet iş ilanlarını her sabah tarar; Ankara ve Düzce'deki kadrolardan
+Kariyer Kapısı'ndaki aktif devlet iş ilanlarını her sabah tarar; Ankara, Düzce, Bolu ve Eskişehir'deki kadrolardan
 Uluslararası İlişkiler mezunu için uygun görünenleri bir web sayfasında listeler.
 
 - **Site:** `docs/` klasörü GitHub Pages ile yayınlanır.
