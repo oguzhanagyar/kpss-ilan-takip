@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-28T09:30+03:00",
- "taranan": 41,
+ "guncelleme": "2026-12-29T09:49+03:00",
+ "taranan": 39,
  "profil": {
   "bolum": "Uluslararası İlişkiler (lisans)",
   "iller": [
@@ -11,48 +11,6 @@
   ]
  },
  "ilanlar": [
-  {
-   "kurum": "ORMAN GENEL MÜDÜRLÜĞÜ",
-   "ilan": "2026 YILI 76 ADET SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ (SİLAHLI)  ALIM İLANI",
-   "bitis": "2026-12-28",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-14T00:01",
-   "bitisSaat": "23:59",
-   "id": "324b137e-63a5-49ac-a384-3205bdc9ce21-0",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "KORUMA VE GÜVENLİK GÖREVLİSİ (ERKEK- SİLAHLI)",
-   "il": "Ankara",
-   "kontenjan": 70,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
-   "notlar": [
-    "Lise / ön lisans mezunları için",
-    "KPSS P94 isteniyor; bu puan türü sizde yok"
-   ]
-  },
-  {
-   "kurum": "ORMAN GENEL MÜDÜRLÜĞÜ",
-   "ilan": "2026 YILI 76 ADET SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ (SİLAHLI)  ALIM İLANI",
-   "bitis": "2026-12-28",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-14T00:01",
-   "bitisSaat": "23:59",
-   "id": "324b137e-63a5-49ac-a384-3205bdc9ce21-1",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "KORUMA VE GÜVENLİK GÖREVLİSİ (KADIN- SİLAHLI)",
-   "il": "Ankara",
-   "kontenjan": 6,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
-   "notlar": [
-    "Lise / ön lisans mezunları için",
-    "KPSS P94 isteniyor; bu puan türü sizde yok"
-   ]
-  },
   {
    "kurum": "ADALET BAKANLIĞI",
    "ilan": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
