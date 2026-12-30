@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-29T09:49+03:00",
- "taranan": 39,
+ "guncelleme": "2026-12-30T09:13+03:00",
+ "taranan": 35,
  "profil": {
   "bolum": "Uluslararası İlişkiler (lisans)",
   "iller": [
@@ -11,395 +11,6 @@
   ]
  },
  "ilanlar": [
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "362da3b6-7f28-42d7-abb0-fd8c9d7ceee2-0",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "GRUP B1 (Kıdemli DevOps Mühendisi, Kıdemli Java Yazılım Geliştirme Uzmanı)",
-   "il": "Ankara (merkez)",
-   "kontenjan": 2,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P3 en az 70 isteniyor; puanınız yetmiyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "362da3b6-7f28-42d7-abb0-fd8c9d7ceee2-1",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "GRUP B2 (Kıdemli İçerik Yönetimi ve Sistem Uzmanı)",
-   "il": "Ankara (merkez)",
-   "kontenjan": 2,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P3 en az 70 isteniyor; puanınız yetmiyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "362da3b6-7f28-42d7-abb0-fd8c9d7ceee2-2",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "GRUP C1 (Kıdemli Oracle Veri Tabanı Uzmanı, Kıdemli PostgreSQL Veri Tabanı Uzmanı, Java Yazılım Geliştirme Uzmanı, Test Uzmanı)",
-   "il": "Ankara (merkez)",
-   "kontenjan": 5,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P3 en az 70 isteniyor; puanınız yetmiyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "362da3b6-7f28-42d7-abb0-fd8c9d7ceee2-3",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "GRUP C2 (Sistem Uzmanı, Ağ Uzmanı, Kıdemli Veri Merkezi ve Operasyonları Uzmanı, Kıdemli Veri Merkezi Uzmanı, Bilgi Güvenliği Uzmanı, Bilgi Güvenliği Uzmanı (Sızma Testi))",
-   "il": "Ankara (merkez)",
-   "kontenjan": 6,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P3 en az 70 isteniyor; puanınız yetmiyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "362da3b6-7f28-42d7-abb0-fd8c9d7ceee2-4",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "GRUP D1 (Oracle Veri Tabanı Uzmanı, PostgreSQL Veri Tabanı Uzmanı, Yapay Zekâ Geliştirme Uzmanı)",
-   "il": "Ankara (merkez)",
-   "kontenjan": 3,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P3 en az 70 isteniyor; puanınız yetmiyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "362da3b6-7f28-42d7-abb0-fd8c9d7ceee2-5",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "GRUP D2 (Ağ Uzmanı, Veri Merkezi ve Operasyonları Uzmanı, Veri Merkezi Uzmanı, Bilgi Güvenliği Uzmanı)",
-   "il": "Ankara (merkez)",
-   "kontenjan": 4,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P3 en az 70 isteniyor; puanınız yetmiyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "18 SÖZLEŞMELİ MÜHENDİS ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "53df86f7-69bf-484f-819f-3ae498355b41-0",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Grup A (Yazılım Test Uzmanı)",
-   "il": "Ankara (merkez)",
-   "kontenjan": 2,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "18 SÖZLEŞMELİ MÜHENDİS ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "53df86f7-69bf-484f-819f-3ae498355b41-1",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Grup B (Java Yazılım Geliştirme Uzmanı)",
-   "il": "Ankara (merkez)",
-   "kontenjan": 4,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "18 SÖZLEŞMELİ MÜHENDİS ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "53df86f7-69bf-484f-819f-3ae498355b41-2",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Grup C (Mobil Uygulama Geliştirme Uzmanı)",
-   "il": "Ankara (merkez)",
-   "kontenjan": 1,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "18 SÖZLEŞMELİ MÜHENDİS ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "53df86f7-69bf-484f-819f-3ae498355b41-3",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Grup D (Ağ ve Sistem Mühendisi, Bilgi Güvenliği Mühendisi, Ses ve Görüntü Bilişim Sistemi (SEGBİS) – Ses ve Görüntü Sistemleri Uzmanı, Enerji Uzmanı )",
-   "il": "Ankara (merkez)",
-   "kontenjan": 7,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "ADALET BAKANLIĞI",
-   "ilan": "18 SÖZLEŞMELİ MÜHENDİS ALIMI İLANI",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-15T00:01",
-   "bitisSaat": "23:59",
-   "id": "53df86f7-69bf-484f-819f-3ae498355b41-4",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Grup E (İş Analisti)",
-   "il": "Ankara (merkez)",
-   "kontenjan": 4,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor",
-    "Mesleki deneyim şartı var"
-   ]
-  },
-  {
-   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilan": "20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-14T09:00",
-   "bitisSaat": "13:00",
-   "id": "445bafe2-59af-4147-8dc8-0c895c85c746-0",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Destek Personeli (Hastane Temizlik Hizmetleri - Erkek)",
-   "il": "Ankara",
-   "kontenjan": 6,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-   "notlar": [
-    "Lise / ön lisans mezunları için",
-    "KPSS P3 en az 60; puanınız yeterli"
-   ]
-  },
-  {
-   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilan": "20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-14T09:00",
-   "bitisSaat": "13:00",
-   "id": "445bafe2-59af-4147-8dc8-0c895c85c746-1",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Destek Personeli (Temizlik Hizmetleri - Erkek)",
-   "il": "Ankara",
-   "kontenjan": 3,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-   "notlar": [
-    "Lise / ön lisans mezunları için",
-    "KPSS P3 en az 60; puanınız yeterli"
-   ]
-  },
-  {
-   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilan": "20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-14T09:00",
-   "bitisSaat": "13:00",
-   "id": "445bafe2-59af-4147-8dc8-0c895c85c746-2",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Diğer Sağlık Personeli (Perfüzyonist)",
-   "il": "Ankara",
-   "kontenjan": 2,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-   "notlar": [
-    "Uluslararası İlişkiler bölümü kabul edilmiyor",
-    "KPSS P3 en az 60; puanınız yeterli"
-   ]
-  },
-  {
-   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilan": "20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-14T09:00",
-   "bitisSaat": "13:00",
-   "id": "445bafe2-59af-4147-8dc8-0c895c85c746-3",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Mühendis (Bilgisayar)",
-   "il": "Ankara",
-   "kontenjan": 1,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P3 en az 60; puanınız yeterli"
-   ]
-  },
-  {
-   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilan": "20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-14T09:00",
-   "bitisSaat": "13:00",
-   "id": "445bafe2-59af-4147-8dc8-0c895c85c746-4",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Koruma ve Güvenlik Görevlisi (Erkek)",
-   "il": "Ankara",
-   "kontenjan": 4,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-   "notlar": [
-    "Lise / ön lisans mezunları için",
-    "KPSS P3 en az 60; puanınız yeterli"
-   ]
-  },
-  {
-   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilan": "20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-14T09:00",
-   "bitisSaat": "13:00",
-   "id": "445bafe2-59af-4147-8dc8-0c895c85c746-5",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Tekniker (İnşaat)",
-   "il": "Ankara",
-   "kontenjan": 1,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P3 en az 60; puanınız yeterli"
-   ]
-  },
-  {
-   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "ilan": "20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
-   "bitis": "2026-12-29",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-14T09:00",
-   "bitisSaat": "13:00",
-   "id": "445bafe2-59af-4147-8dc8-0c895c85c746-6",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "Sağlık Teknikeri  (İlk ve Acil Yardım)",
-   "il": "Ankara",
-   "kontenjan": 3,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS P3 en az 60; puanınız yeterli"
-   ]
-  },
   {
    "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
    "ilan": "6 SÖZLEŞMELİ RESTORATÖR ALIMI DUYURUSU",
@@ -1055,6 +666,90 @@
    "notlar": [
     "Herhangi bir lisans bölümü kabul ediliyor gibi",
     "KPSS P48 isteniyor; bu puan türü sizde yok"
+   ]
+  },
+  {
+   "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
+   "ilan": "HAZİNE VE MALİYE BAKANLIĞI-HAZİNE VE MALİYE UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
+   "bitis": "2027-01-22",
+   "ilk": "2026-12-30",
+   "baslangic": "2027-01-11T09:00",
+   "bitisSaat": "18:00",
+   "id": "bb42eb01-c598-4aa6-97dc-8bcf885b65eb-0",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kariyer meslek)",
+   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
+   "kadro": "ALAN-1 GENEL",
+   "il": "Ankara (merkez)",
+   "kontenjan": 36,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+   "notlar": [
+    "Uluslararası İlişkiler bölümü kabul edilmiyor",
+    "KPSS P3 en az 75 isteniyor; puanınız yetmiyor"
+   ]
+  },
+  {
+   "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
+   "ilan": "HAZİNE VE MALİYE BAKANLIĞI-HAZİNE VE MALİYE UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
+   "bitis": "2027-01-22",
+   "ilk": "2026-12-30",
+   "baslangic": "2027-01-11T09:00",
+   "bitisSaat": "18:00",
+   "id": "bb42eb01-c598-4aa6-97dc-8bcf885b65eb-1",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kariyer meslek)",
+   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
+   "kadro": "ALAN-2 HUKUK",
+   "il": "Ankara (merkez)",
+   "kontenjan": 16,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+   "notlar": [
+    "Uluslararası İlişkiler bölümü kabul edilmiyor",
+    "KPSS P3 en az 75 isteniyor; puanınız yetmiyor"
+   ]
+  },
+  {
+   "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
+   "ilan": "HAZİNE VE MALİYE BAKANLIĞI-HAZİNE VE MALİYE UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
+   "bitis": "2027-01-22",
+   "ilk": "2026-12-30",
+   "baslangic": "2027-01-11T09:00",
+   "bitisSaat": "18:00",
+   "id": "bb42eb01-c598-4aa6-97dc-8bcf885b65eb-2",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kariyer meslek)",
+   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
+   "kadro": "ALAN-3 İKTİSAT",
+   "il": "Ankara (merkez)",
+   "kontenjan": 9,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+   "notlar": [
+    "Uluslararası İlişkiler bölümü kabul edilmiyor",
+    "KPSS P3 en az 75 isteniyor; puanınız yetmiyor"
+   ]
+  },
+  {
+   "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
+   "ilan": "HAZİNE VE MALİYE BAKANLIĞI-HAZİNE VE MALİYE UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
+   "bitis": "2027-01-22",
+   "ilk": "2026-12-30",
+   "baslangic": "2027-01-11T09:00",
+   "bitisSaat": "18:00",
+   "id": "bb42eb01-c598-4aa6-97dc-8bcf885b65eb-3",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kariyer meslek)",
+   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
+   "kadro": "ALAN-4 ENDÜSTRİ MÜHENDİSLİĞİ/İSTATİSTİK",
+   "il": "Ankara (merkez)",
+   "kontenjan": 13,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+   "notlar": [
+    "Teknik / meslek kadrosu, bölümünüze uygun değil",
+    "KPSS P3 en az 75 isteniyor; puanınız yetmiyor"
    ]
   },
   {
