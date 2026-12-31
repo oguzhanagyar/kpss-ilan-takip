@@ -1,6 +1,6 @@
 {
- "guncelleme": "2026-12-30T09:13+03:00",
- "taranan": 35,
+ "guncelleme": "2026-12-31T09:31+03:00",
+ "taranan": 51,
  "profil": {
   "bolum": "Uluslararası İlişkiler (lisans)",
   "iller": [
@@ -11,27 +11,6 @@
   ]
  },
  "ilanlar": [
-  {
-   "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
-   "ilan": "6 SÖZLEŞMELİ RESTORATÖR ALIMI DUYURUSU",
-   "bitis": "2026-12-30",
-   "ilk": "2026-12-21",
-   "baslangic": "2026-12-16T00:00",
-   "bitisSaat": "23:59",
-   "id": "45383e1b-0989-4dd0-9af9-f32cec0b63b5-1",
-   "grup": "elenen",
-   "statu": "sozlesmeli",
-   "statuAd": "Sözleşmeli memur (4/B)",
-   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
-   "kadro": "RESTORATÖR-2",
-   "il": "Ankara",
-   "kontenjan": 3,
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
-   "notlar": [
-    "Teknik / meslek kadrosu, bölümünüze uygun değil",
-    "KPSS bilgisi ilanda bulunamadı"
-   ]
-  },
   {
    "kurum": "DEVLET ARŞİVLERİ BAŞKANLIĞI",
    "ilan": "4/B SÖZLEŞMELİ PERSONEL ALIM İLANI-2",
@@ -521,6 +500,25 @@
    ]
   },
   {
+   "kurum": "SAĞLIK BAKANLIĞI",
+   "ilan": "MERKEZ VE TAŞRA TEŞKİLATI HİZMET BİRİMLERİNDE İSTİHDAM EDİLMEK ÜZERE  29.061 SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "bitis": "2027-01-07",
+   "ilk": "2026-12-31",
+   "baslangic": "2026-12-30T10:01",
+   "bitisSaat": "21:02",
+   "id": "fff457d4-87c4-4ed0-9c04-737e93bf86e5",
+   "grup": "osym",
+   "statu": "sozlesmeli",
+   "statuAd": "Sözleşmeli memur (4/B)",
+   "statuAciklama": "657/4-B sözleşmeli personel; şartlar oluşunca kadroya geçiş hakkı vardır.",
+   "kadro": "ÖSYM ile tercih (KPSS puanıyla yerleştirme)",
+   "il": "Kılavuza bakın",
+   "link": "https://ais.osym.gov.tr/yetki/giris",
+   "notlar": [
+    "Tercih kılavuzunda Ankara, Düzce, Bolu ve Eskişehir için Uluslararası İlişkiler kodlu kadroları arayın"
+   ]
+  },
+  {
    "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
    "ilan": "STAJYER MUHASEBAT KONTROLÖRLÜĞÜ GİRİŞ SINAVI",
    "bitis": "2027-01-08",
@@ -627,6 +625,69 @@
    ]
   },
   {
+   "kurum": "DANIŞTAY BAŞKANLIĞI",
+   "ilan": "2027 YILI KADROLU PERSONEL ALIMI",
+   "bitis": "2027-01-15",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-04T00:01",
+   "bitisSaat": "23:59",
+   "id": "6fd9b65f-871c-4520-98c5-ee0d4c6b515f-0",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "TEKNİSYEN (SIHHİ TESİSAT)",
+   "il": "Ankara",
+   "kontenjan": 1,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd9b65f-871c-4520-98c5-ee0d4c6b515f",
+   "notlar": [
+    "Teknik / meslek kadrosu, bölümünüze uygun değil",
+    "KPSS P94 isteniyor; bu puan türü sizde yok"
+   ]
+  },
+  {
+   "kurum": "DANIŞTAY BAŞKANLIĞI",
+   "ilan": "2027 YILI KADROLU PERSONEL ALIMI",
+   "bitis": "2027-01-15",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-04T00:01",
+   "bitisSaat": "23:59",
+   "id": "6fd9b65f-871c-4520-98c5-ee0d4c6b515f-1",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "HİZMETLİ",
+   "il": "Ankara",
+   "kontenjan": 4,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd9b65f-871c-4520-98c5-ee0d4c6b515f",
+   "notlar": [
+    "Lise / ön lisans mezunları için",
+    "KPSS P94 isteniyor; bu puan türü sizde yok"
+   ]
+  },
+  {
+   "kurum": "DANIŞTAY BAŞKANLIĞI",
+   "ilan": "2027 YILI KADROLU PERSONEL ALIMI",
+   "bitis": "2027-01-15",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-04T00:01",
+   "bitisSaat": "23:59",
+   "id": "6fd9b65f-871c-4520-98c5-ee0d4c6b515f-2",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "HİZMETLİ (KASAP)",
+   "il": "Ankara",
+   "kontenjan": 1,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd9b65f-871c-4520-98c5-ee0d4c6b515f",
+   "notlar": [
+    "Lise / ön lisans mezunları için",
+    "KPSS P94 isteniyor; bu puan türü sizde yok"
+   ]
+  },
+  {
    "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
    "ilan": "HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI (2027)",
    "bitis": "2027-01-15",
@@ -666,6 +727,154 @@
    "notlar": [
     "Herhangi bir lisans bölümü kabul ediliyor gibi",
     "KPSS P48 isteniyor; bu puan türü sizde yok"
+   ]
+  },
+  {
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "ilan": "KADROLU ELEKTRİK TEKNİSYENİ ALIM İLANI",
+   "bitis": "2027-01-17",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-09T00:01",
+   "bitisSaat": "23:59",
+   "id": "20cd5c1d-fed3-433e-90c5-6c5b33e9973c-0",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "KADROLU ELEKTRİK TEKNİSYENİ ALIM İLANI",
+   "il": "Ankara, Eskişehir",
+   "kontenjan": 3,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+   "notlar": [
+    "Teknik / meslek kadrosu, bölümünüze uygun değil",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
+   ]
+  },
+  {
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "ilan": "KADROLU AVUKAT İLANI",
+   "bitis": "2027-01-17",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-09T00:01",
+   "bitisSaat": "23:59",
+   "id": "49d83305-be0d-488c-b814-844f4a95c9f1-0",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "KADROLU AVUKAT ALIMI İLANI",
+   "il": "Ankara",
+   "kontenjan": 4,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+   "notlar": [
+    "Teknik / meslek kadrosu, bölümünüze uygun değil",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor",
+    "Mesleki deneyim şartı var"
+   ]
+  },
+  {
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "ilan": "KADROLU PSİKOLOG ALIM İLANI",
+   "bitis": "2027-01-17",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-09T00:01",
+   "bitisSaat": "23:59",
+   "id": "6ecb74bb-503b-4661-8d70-efe12f79fcc5-0",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "KADROLU PSİKOLOG ALIM İLANI",
+   "il": "Ankara",
+   "kontenjan": 5,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+   "notlar": [
+    "Uluslararası İlişkiler bölümü kabul edilmiyor",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
+   ]
+  },
+  {
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "ilan": "KADROLU MÜTERCİM ALIMI İLANI",
+   "bitis": "2027-01-17",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-09T00:01",
+   "bitisSaat": "23:59",
+   "id": "d41e8679-276e-4dd1-b26d-5cca02b15023-0",
+   "grup": "kontrol",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "KADROLU İNGİLİZCE MÜTERCİM ALIMI İLANI",
+   "il": "Ankara",
+   "kontenjan": 3,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+   "notlar": [
+    "Herhangi bir lisans bölümü kabul ediliyor gibi",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
+   ]
+  },
+  {
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "ilan": "KADROLU MÜTERCİM ALIMI İLANI",
+   "bitis": "2027-01-17",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-09T00:01",
+   "bitisSaat": "23:59",
+   "id": "d41e8679-276e-4dd1-b26d-5cca02b15023-1",
+   "grup": "kontrol",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "KADROLU FRANSIZCA MÜTERCİM ALIMI İLANI",
+   "il": "Ankara",
+   "kontenjan": 2,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+   "notlar": [
+    "Herhangi bir lisans bölümü kabul ediliyor gibi",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
+   ]
+  },
+  {
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "ilan": "KADROLU ELEKTRONİK HABERLEŞME TEKNİSYENİ ALIM İLANI",
+   "bitis": "2027-01-17",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-09T00:01",
+   "bitisSaat": "23:59",
+   "id": "f04009c1-a960-4e7b-b01c-b087969f184a-0",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "KADROLU ELEKTRONİK HABERLEŞME TEKNİSYENİ ALIM İLANI",
+   "il": "Ankara",
+   "kontenjan": 2,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f04009c1-a960-4e7b-b01c-b087969f184a",
+   "notlar": [
+    "Teknik / meslek kadrosu, bölümünüze uygun değil",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
+   ]
+  },
+  {
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "ilan": "KADROLU ELEKTRONİK HABERLEŞME TEKNİKERİ ALIM İLANI",
+   "bitis": "2027-01-17",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-09T00:01",
+   "bitisSaat": "23:59",
+   "id": "fee80219-ba9b-4468-ba37-61ef1efd3d44-0",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "ELEKTRONİK HABERLEŞME TEKNİKERİ ALIM İLANI",
+   "il": "Ankara",
+   "kontenjan": 1,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=fee80219-ba9b-4468-ba37-61ef1efd3d44",
+   "notlar": [
+    "Teknik / meslek kadrosu, bölümünüze uygun değil",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
    ]
   },
   {
@@ -750,6 +959,174 @@
    "notlar": [
     "Teknik / meslek kadrosu, bölümünüze uygun değil",
     "KPSS P3 en az 75 isteniyor; puanınız yetmiyor"
+   ]
+  },
+  {
+   "kurum": "TİCARET BAKANLIĞI",
+   "ilan": "PERSONEL ALIM İLANI",
+   "bitis": "2027-01-22",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-11T10:00",
+   "bitisSaat": "17:00",
+   "id": "8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348-4",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "SÖZLEŞMELİ DESTEK PERSONELİ (TEMİZLİK, BASİT BAKIM ONARIM-ERKEK) (MERKEZ)",
+   "il": "Ankara (merkez)",
+   "kontenjan": 25,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+   "notlar": [
+    "Lise / ön lisans mezunları için",
+    "KPSS P94 isteniyor; bu puan türü sizde yok"
+   ]
+  },
+  {
+   "kurum": "TİCARET BAKANLIĞI",
+   "ilan": "PERSONEL ALIM İLANI",
+   "bitis": "2027-01-22",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-11T10:00",
+   "bitisSaat": "17:00",
+   "id": "8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348-5",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "SÖZLEŞMELİ DESTEK PERSONELİ (TEMİZLİK, BASİT BAKIM ONARIM) (TAŞRA)",
+   "il": "Eskişehir",
+   "kontenjan": 1,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+   "notlar": [
+    "Lise / ön lisans mezunları için",
+    "KPSS P94 isteniyor; bu puan türü sizde yok"
+   ]
+  },
+  {
+   "kurum": "TİCARET BAKANLIĞI",
+   "ilan": "PERSONEL ALIM İLANI",
+   "bitis": "2027-01-22",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-11T10:00",
+   "bitisSaat": "17:00",
+   "id": "8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348-6",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "SÖZLEŞMELİ DESTEK PERSONELİ (ŞOFÖR-ERKEK) (TAŞRA)",
+   "il": "Ankara",
+   "kontenjan": 1,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+   "notlar": [
+    "Lise / ön lisans mezunları için",
+    "KPSS P94 isteniyor; bu puan türü sizde yok"
+   ]
+  },
+  {
+   "kurum": "TİCARET BAKANLIĞI",
+   "ilan": "PERSONEL ALIM İLANI",
+   "bitis": "2027-01-22",
+   "ilk": "2026-12-31",
+   "baslangic": "2027-01-11T10:00",
+   "bitisSaat": "17:00",
+   "id": "8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348-7",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kadrolu)",
+   "statuAciklama": "Kadrolu devlet memuru (657 sayılı Kanun).",
+   "kadro": "MEMUR (MERKEZ)",
+   "il": "Ankara (merkez)",
+   "kontenjan": 10,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+   "notlar": [
+    "Uluslararası İlişkiler bölümü kabul ediliyor",
+    "KPSS P3 en az 70 isteniyor; puanınız yetmiyor"
+   ]
+  },
+  {
+   "kurum": "TÜRK PATENT VE MARKA KURUMU",
+   "ilan": "TÜRK PATENT VE MARKA KURUMU - SINAİ MÜLKİYET UZMAN YARDIMCISI KADROLARINA GİRİŞ SINAVI DUYURUSU-2026",
+   "bitis": "2027-01-30",
+   "ilk": "2026-12-31",
+   "baslangic": "2026-12-31T00:00",
+   "bitisSaat": "23:59",
+   "id": "394f4df5-96f1-4f93-98af-b68fbeb1f0cd-0",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kariyer meslek)",
+   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
+   "kadro": "1. Grup",
+   "il": "Ankara",
+   "kontenjan": 11,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+   "notlar": [
+    "Uluslararası İlişkiler bölümü kabul edilmiyor",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
+   ]
+  },
+  {
+   "kurum": "TÜRK PATENT VE MARKA KURUMU",
+   "ilan": "TÜRK PATENT VE MARKA KURUMU - SINAİ MÜLKİYET UZMAN YARDIMCISI KADROLARINA GİRİŞ SINAVI DUYURUSU-2026",
+   "bitis": "2027-01-30",
+   "ilk": "2026-12-31",
+   "baslangic": "2026-12-31T00:00",
+   "bitisSaat": "23:59",
+   "id": "394f4df5-96f1-4f93-98af-b68fbeb1f0cd-1",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kariyer meslek)",
+   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
+   "kadro": "2. Grup",
+   "il": "Ankara",
+   "kontenjan": 3,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+   "notlar": [
+    "Uluslararası İlişkiler bölümü kabul edilmiyor",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
+   ]
+  },
+  {
+   "kurum": "TÜRK PATENT VE MARKA KURUMU",
+   "ilan": "TÜRK PATENT VE MARKA KURUMU - SINAİ MÜLKİYET UZMAN YARDIMCISI KADROLARINA GİRİŞ SINAVI DUYURUSU-2026",
+   "bitis": "2027-01-30",
+   "ilk": "2026-12-31",
+   "baslangic": "2026-12-31T00:00",
+   "bitisSaat": "23:59",
+   "id": "394f4df5-96f1-4f93-98af-b68fbeb1f0cd-2",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kariyer meslek)",
+   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
+   "kadro": "3. Grup",
+   "il": "Ankara",
+   "kontenjan": 1,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+   "notlar": [
+    "Uluslararası İlişkiler bölümü kabul edilmiyor",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
+   ]
+  },
+  {
+   "kurum": "TÜRK PATENT VE MARKA KURUMU",
+   "ilan": "TÜRK PATENT VE MARKA KURUMU - SINAİ MÜLKİYET UZMAN YARDIMCISI KADROLARINA GİRİŞ SINAVI DUYURUSU-2026",
+   "bitis": "2027-01-30",
+   "ilk": "2026-12-31",
+   "baslangic": "2026-12-31T00:00",
+   "bitisSaat": "23:59",
+   "id": "394f4df5-96f1-4f93-98af-b68fbeb1f0cd-3",
+   "grup": "elenen",
+   "statu": "memur",
+   "statuAd": "Memur (kariyer meslek)",
+   "statuAciklama": "Kadrolu devlet memuru; uzman/müfettiş yardımcılığı gibi kariyer meslek.",
+   "kadro": "4. Grup",
+   "il": "Ankara",
+   "kontenjan": 3,
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+   "notlar": [
+    "Uluslararası İlişkiler bölümü kabul edilmiyor",
+    "KPSS isteniyor; taban puan ilanda tabloda ya da sıralamayla belirleniyor"
    ]
   },
   {
